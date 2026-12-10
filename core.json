@@ -369,9 +369,12 @@
         "schemeTwists": 11,
         "postRandomization": {
           "villains": {
-            "forceInclude": [
-              "Gotham City Underworld"
-            ],
+            "forceIncludeMatching": {
+              "matching": [
+                "Gotham City",
+                "Arkham Asylum"
+              ]
+            },
             "priority": 10
           }
         },
