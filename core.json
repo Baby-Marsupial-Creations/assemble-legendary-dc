@@ -140,62 +140,110 @@
       {
         "name": "Captain Cold",
         "postRandomization": {
-          "villains": {
-            "forceIncludeMatching": {
-              "matching": [
-                "Rogues"
-              ]
-            },
-            "priority": 10
-          }
+          "conditionalRules": [
+            {
+              "parameter": "numberOfPlayers",
+              "conditions": {
+                "2-5": {
+                  "villains": {
+                    "forceIncludeMatching": {
+                      "matching": [
+                        "Rogues"
+                      ]
+                    },
+                    "priority": 10
+                  }
+                }
+              }
+            }
+          ]
         },
         "displayName": "Captain Cold"
       },
       {
         "name": "Circe",
         "postRandomization": {
-          "henchmen": {
-            "forceInclude": [
-              "Beastiamorphs"
-            ],
-            "priority": 10
-          }
+          "conditionalRules": [
+            {
+              "parameter": "numberOfPlayers",
+              "conditions": {
+                "2-5": {
+                  "henchmen": {
+                    "forceInclude": [
+                      "Beastiamorphs"
+                    ],
+                    "priority": 10
+                  }
+                }
+              }
+            }
+          ]
         },
         "displayName": "Circe"
       },
       {
         "name": "Deathstroke",
         "postRandomization": {
-          "villains": {
-            "forceInclude": [
-              "Titans For Hire"
-            ],
-            "priority": 10
-          }
+          "conditionalRules": [
+            {
+              "parameter": "numberOfPlayers",
+              "conditions": {
+                "2-5": {
+                  "villains": {
+                    "forceInclude": [
+                      "Titans For Hire"
+                    ],
+                    "priority": 10
+                  }
+                }
+              }
+            }
+          ]
         },
         "displayName": "Deathstroke"
       },
       {
         "name": "The Joker",
         "postRandomization": {
-          "villains": {
-            "forceInclude": [
-              "Gotham City Underworld"
-            ],
-            "priority": 10
-          }
+          "conditionalRules": [
+            {
+              "parameter": "numberOfPlayers",
+              "conditions": {
+                "2-5": {
+                  "villains": {
+                    "forceIncludeMatching": {
+                      "matching": [
+                        "Gotham City",
+                        "Arkham Asylum"
+                      ]
+                    },
+                    "priority": 10
+                  }
+                }
+              }
+            }
+          ]
         },
         "displayName": "The Joker"
       },
       {
         "name": "Lex Luthor",
         "postRandomization": {
-          "villains": {
-            "forceInclude": [
-              "Legion Of Doom"
-            ],
-            "priority": 10
-          }
+          "conditionalRules": [
+            {
+              "parameter": "numberOfPlayers",
+              "conditions": {
+                "2-5": {
+                  "villains": {
+                    "forceInclude": [
+                      "Legion Of Doom"
+                    ],
+                    "priority": 10
+                  }
+                }
+              }
+            }
+          ]
         },
         "displayName": "Lex Luthor"
       }
