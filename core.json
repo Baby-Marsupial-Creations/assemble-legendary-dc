@@ -40,13 +40,13 @@
         "displayName": "Cyborg"
       },
       {
-        "name": "The Flash",
+        "name": "The Flash (Barry Allen)",
         "team": "Justice League",
         "types": [
           "Covert",
           "Instinct"
         ],
-        "displayName": "The Flash"
+        "displayName": "The Flash (Barry Allen)"
       },
       {
         "name": "Green Arrow",
@@ -60,14 +60,14 @@
         "displayName": "Green Arrow"
       },
       {
-        "name": "Green Lantern",
+        "name": "Green Lantern (John Stewart)",
         "team": "Justice League",
         "types": [
           "Ranged",
           "Strength",
           "Tech"
         ],
-        "displayName": "Green Lantern"
+        "displayName": "Green Lantern (John Stewart)"
       },
       {
         "name": "Hawkgirl",
