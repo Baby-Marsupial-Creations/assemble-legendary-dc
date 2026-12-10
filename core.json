@@ -141,9 +141,11 @@
         "name": "Captain Cold",
         "postRandomization": {
           "villains": {
-            "forceInclude": [
-              "Rogues"
-            ],
+            "forceIncludeMatching": {
+              "matching": [
+                "Rogues"
+              ]
+            },
             "priority": 10
           }
         },
