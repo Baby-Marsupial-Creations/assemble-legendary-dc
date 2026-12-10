@@ -384,11 +384,20 @@
         "name": "Kingdom Come",
         "schemeTwists": 8,
         "postRandomization": {
-          "villains": {
-            "addExtra": 2
-          },
-          "notes": [
-            "Shuffle the two extra Villain Groups and 3 Bystanders into a \"Mankind Liberation Front\" deck instead of the Villain Deck."
+          "dynamicNotes": [
+            {
+              "template": "Shuffle two extra Villain Groups ({extraVillains1} and {extraVillains2}) and 3 Bystanders into a \"Mankind Liberation Front\" deck.",
+              "variables": {
+                "extraVillains1": {
+                  "type": "randomUnusedElementOfType",
+                  "elementType": "villains"
+                },
+                "extraVillains2": {
+                  "type": "randomUnusedElementOfType",
+                  "elementType": "villains"
+                }
+              }
+            }
           ]
         },
         "displayName": "Kingdom Come"
