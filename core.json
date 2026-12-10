@@ -1,0 +1,381 @@
+{
+  "expansion": {
+    "id": "core",
+    "name": "Core Set",
+    "heroes": [
+      {
+        "name": "Aquaman",
+        "team": "Justice League",
+        "types": [
+          "Covert",
+          "Strength"
+        ],
+        "displayName": "Aquaman"
+      },
+      {
+        "name": "Batman",
+        "team": "Justice League",
+        "types": [
+          "Covert",
+          "Tech"
+        ],
+        "displayName": "Batman"
+      },
+      {
+        "name": "Black Canary",
+        "team": "Birds Of Prey",
+        "types": [
+          "Instinct",
+          "Ranged"
+        ],
+        "displayName": "Black Canary"
+      },
+      {
+        "name": "Cyborg",
+        "team": "Titans",
+        "types": [
+          "Strength",
+          "Tech"
+        ],
+        "displayName": "Cyborg"
+      },
+      {
+        "name": "The Flash",
+        "team": "Justice League",
+        "types": [
+          "Covert",
+          "Instinct"
+        ],
+        "displayName": "The Flash"
+      },
+      {
+        "name": "Green Arrow",
+        "team": "Justice League",
+        "types": [
+          "Covert",
+          "Ranged",
+          "Strength",
+          "Tech"
+        ],
+        "displayName": "Green Arrow"
+      },
+      {
+        "name": "Green Lantern",
+        "team": "Justice League",
+        "types": [
+          "Ranged",
+          "Strength",
+          "Tech"
+        ],
+        "displayName": "Green Lantern"
+      },
+      {
+        "name": "Hawkgirl",
+        "team": "Justice League",
+        "types": [
+          "Instinct",
+          "Strength"
+        ],
+        "displayName": "Hawkgirl"
+      },
+      {
+        "name": "Martian Manhunter",
+        "team": "Justice League",
+        "types": [
+          "Covert",
+          "Instinct",
+          "Ranged",
+          "Strength",
+          "Tech"
+        ],
+        "displayName": "Martian Manhunter"
+      },
+      {
+        "name": "Nightwing",
+        "team": "Titans",
+        "types": [
+          "Instinct",
+          "Tech"
+        ],
+        "displayName": "Nightwing"
+      },
+      {
+        "name": "Starfire",
+        "team": "Titans",
+        "types": [
+          "Covert",
+          "Ranged"
+        ],
+        "displayName": "Starfire"
+      },
+      {
+        "name": "Superman",
+        "team": "Justice League",
+        "types": [
+          "Ranged",
+          "Strength"
+        ],
+        "displayName": "Superman"
+      },
+      {
+        "name": "Wonder Woman",
+        "team": "Justice League",
+        "types": [
+          "Instinct",
+          "Strength"
+        ],
+        "displayName": "Wonder Woman"
+      },
+      {
+        "name": "Zatanna",
+        "team": "Justice League Dark",
+        "types": [
+          "Covert",
+          "Ranged"
+        ],
+        "displayName": "Zatanna"
+      }
+    ],
+    "masterminds": [
+      {
+        "name": "Captain Cold",
+        "postRandomization": {
+          "villains": {
+            "forceInclude": [
+              "Rogues"
+            ],
+            "priority": 10
+          }
+        },
+        "displayName": "Captain Cold"
+      },
+      {
+        "name": "Circe",
+        "postRandomization": {
+          "henchmen": {
+            "forceInclude": [
+              "Beastiamorphs"
+            ],
+            "priority": 10
+          }
+        },
+        "displayName": "Circe"
+      },
+      {
+        "name": "Deathstroke",
+        "postRandomization": {
+          "villains": {
+            "forceInclude": [
+              "Titans For Hire"
+            ],
+            "priority": 10
+          }
+        },
+        "displayName": "Deathstroke"
+      },
+      {
+        "name": "The Joker",
+        "postRandomization": {
+          "villains": {
+            "forceInclude": [
+              "Gotham City Underworld"
+            ],
+            "priority": 10
+          }
+        },
+        "displayName": "The Joker"
+      },
+      {
+        "name": "Lex Luthor",
+        "postRandomization": {
+          "villains": {
+            "forceInclude": [
+              "Legion Of Doom"
+            ],
+            "priority": 10
+          }
+        },
+        "displayName": "Lex Luthor"
+      }
+    ],
+    "villains": [
+      {
+        "name": "Fearsome Five",
+        "displayName": "Fearsome Five"
+      },
+      {
+        "name": "Gotham City Underworld",
+        "displayName": "Gotham City Underworld"
+      },
+      {
+        "name": "Legion Of Doom",
+        "displayName": "Legion Of Doom"
+      },
+      {
+        "name": "Rogues",
+        "displayName": "Rogues"
+      },
+      {
+        "name": "Superman Revenge Squad",
+        "displayName": "Superman Revenge Squad"
+      },
+      {
+        "name": "Titans For Hire",
+        "displayName": "Titans For Hire"
+      },
+      {
+        "name": "Villainy Inc.",
+        "displayName": "Villainy Inc."
+      }
+    ],
+    "henchmen": [
+      {
+        "name": "Beastiamorphs",
+        "displayName": "Beastiamorphs"
+      },
+      {
+        "name": "Devoted Goons",
+        "displayName": "Devoted Goons"
+      },
+      {
+        "name": "H.I.V.E. Soldiers",
+        "displayName": "H.I.V.E. Soldiers"
+      },
+      {
+        "name": "The Manhunters",
+        "displayName": "The Manhunters"
+      }
+    ],
+    "schemes": [
+      {
+        "name": "The 12 Labors Of All-Star Superman",
+        "schemeTwists": 11,
+        "postRandomization": {
+          "heroes": {
+            "forceInclude": [
+              "Superman"
+            ],
+            "priority": 10
+          },
+          "notes": [
+            "Put a Wound next to the Scheme as a \"Labor of Superman.\""
+          ]
+        },
+        "displayName": "The 12 Labors Of All-Star Superman"
+      },
+      {
+        "name": "Break Open S.T.A.R. Labs Virus Bank",
+        "schemeTwists": 10,
+        "postRandomization": {
+          "conditionalRules": [
+            {
+              "parameter": "numberOfPlayers",
+              "conditions": {
+                "2": {
+                  "heroes": {
+                    "set": {
+                      "count": 4
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "displayName": "Break Open S.T.A.R. Labs Virus Bank"
+      },
+      {
+        "name": "Conquer Paradise Island Of Themyscira",
+        "schemeTwists": 11,
+        "postRandomization": {
+          "heroes": {
+            "forceInclude": [
+              "Wonder Woman"
+            ],
+            "priority": 10
+          },
+          "conditionalRules": [
+            {
+              "parameter": "numberOfPlayers",
+              "conditions": {
+                "1": {
+                  "heroes": {
+                    "set": {
+                      "count": 4
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "notes": [
+            "Use 30 cards from the Bystander Deck as \"Amazon Warriors\" before adding the normal number of Bystanders to the Villain Deck."
+          ]
+        },
+        "displayName": "Conquer Paradise Island Of Themyscira"
+      },
+      {
+        "name": "Corrupt The Leaders Of Gotham City",
+        "schemeTwists": 11,
+        "postRandomization": {
+          "villains": {
+            "forceInclude": [
+              "Gotham City Underworld"
+            ],
+            "priority": 10
+          }
+        },
+        "displayName": "Corrupt The Leaders Of Gotham City"
+      },
+      {
+        "name": "Kingdom Come",
+        "schemeTwists": 8,
+        "postRandomization": {
+          "villains": {
+            "addExtra": 2
+          },
+          "notes": [
+            "Shuffle the two extra Villain Groups and 3 Bystanders into a \"Mankind Liberation Front\" deck instead of the Villain Deck."
+          ]
+        },
+        "displayName": "Kingdom Come"
+      },
+      {
+        "name": "Lash City With Deadly Tornado",
+        "schemeTwists": 9,
+        "displayName": "Lash City With Deadly Tornado"
+      },
+      {
+        "name": "Merge Earth With Bizarro World",
+        "schemeTwists": 8,
+        "postRandomization": {
+          "villains": {
+            "forceInclude": [
+              "Legion Of Doom"
+            ],
+            "priority": 10
+          },
+          "notes": [
+            "Set Bizarro aside."
+          ]
+        },
+        "displayName": "Merge Earth With Bizarro World"
+      },
+      {
+        "name": "Terrorize Citizens With Joker Venom",
+        "schemeTwists": 8,
+        "postRandomization": {
+          "villains": {
+            "addExtra": 1
+          }
+        },
+        "displayName": "Terrorize Citizens With Joker Venom"
+      },
+      {
+        "name": "Weaponize Chemo Against The City",
+        "schemeTwists": 7,
+        "displayName": "Weaponize Chemo Against The City"
+      }
+    ]
+  }
+}

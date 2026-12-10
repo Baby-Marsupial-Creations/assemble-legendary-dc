@@ -1,0 +1,385 @@
+{
+  "id": "legendary_dc",
+  "name": "Legendary: A DC Deck Building Game",
+  "published": true,
+  "iconData": "game-icons/legendary-dc.jpg",
+  "elementTypes": {
+    "heroes": {
+      "id": "heroes",
+      "name": "Hero",
+      "pluralName": "Heroes",
+      "isRequired": true,
+      "properties": [
+        "team",
+        "types"
+      ]
+    },
+    "villains": {
+      "id": "villains",
+      "name": "Villain",
+      "pluralName": "Villains",
+      "isRequired": true,
+      "properties": []
+    },
+    "henchmen": {
+      "id": "henchmen",
+      "name": "Henchmen",
+      "pluralName": "Henchmen",
+      "isRequired": true,
+      "properties": []
+    },
+    "masterminds": {
+      "id": "masterminds",
+      "name": "Mastermind",
+      "pluralName": "Masterminds",
+      "isRequired": true,
+      "properties": []
+    },
+    "schemes": {
+      "id": "schemes",
+      "name": "Scheme",
+      "pluralName": "Schemes",
+      "isRequired": true,
+      "properties": [
+        "schemeTwists"
+      ]
+    }
+  },
+  "rules": {
+    "playerCountRules": {
+      "1": {
+        "elementCounts": {
+          "heroes": 3,
+          "villains": 1,
+          "henchmen": 1,
+          "masterminds": 1,
+          "schemes": 1
+        }
+      },
+      "2": {
+        "elementCounts": {
+          "heroes": 5,
+          "villains": 2,
+          "henchmen": 1,
+          "masterminds": 1,
+          "schemes": 1
+        }
+      },
+      "3": {
+        "elementCounts": {
+          "heroes": 5,
+          "villains": 3,
+          "henchmen": 1,
+          "masterminds": 1,
+          "schemes": 1
+        }
+      },
+      "4": {
+        "elementCounts": {
+          "heroes": 5,
+          "villains": 4,
+          "henchmen": 2,
+          "masterminds": 1,
+          "schemes": 1
+        }
+      },
+      "5": {
+        "elementCounts": {
+          "heroes": 6,
+          "villains": 5,
+          "henchmen": 2,
+          "masterminds": 1,
+          "schemes": 1
+        }
+      }
+    },
+    "requiredElementTypes": [
+      "heroes",
+      "villains",
+      "henchmen",
+      "masterminds",
+      "schemes"
+    ],
+    "specialRules": {
+      "parameterCalculations": {
+        "masterStrikes": {
+          "basedOn": "numberOfPlayers",
+          "mappings": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 5,
+            "5": 5
+          },
+          "defaultValue": 5
+        },
+        "bystanders": {
+          "basedOn": "numberOfPlayers",
+          "mappings": {
+            "1": 1,
+            "2": 2,
+            "3": 8,
+            "4": 8,
+            "5": 16
+          },
+          "defaultValue": 8
+        },
+        "schemeTwists": {
+          "basedOn": "numberOfPlayers",
+          "mappings": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "defaultValue": 0
+        },
+        "setupNotes": {
+          "basedOn": "numberOfPlayers",
+          "mappings": {
+            "1": [
+              "Use only 2 cards from the chosen Henchmen group in the Villain Deck. Two more cards from that group enter the city at the start of your first turn. Do not use the remaining 6 cards."
+            ],
+            "2": [],
+            "3": [],
+            "4": [],
+            "5": []
+          },
+          "defaultValue": []
+        }
+      }
+    }
+  },
+  "uiSchema": {
+    "calculatedValueDisplays": [
+      {
+        "id": "setup_notes_display",
+        "calculatedValueKey": "setupNotes",
+        "displayType": "list",
+        "displayName": "Setup Notes",
+        "icon": "info",
+        "priority": 100,
+        "showWhenEmpty": false,
+        "position": "after_content",
+        "style": {
+          "cardStyle": "info",
+          "listItemIcon": "arrow_right"
+        }
+      }
+    ],
+    "customFilterPanels": [
+      {
+        "id": "teams_panel",
+        "displayName": "Teams",
+        "elementTypeId": "heroes",
+        "groupByField": "team",
+        "icon": "groups",
+        "showIcons": true,
+        "allowBulkToggle": true,
+        "showSearch": true,
+        "subtitle": "View and select heroes by team affiliation",
+        "displayConfig": {
+          "iconField": "team"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "id": "schemes",
+        "displayName": "Scheme",
+        "icon": "description",
+        "priority": 1,
+        "showWhenEmpty": false,
+        "showFilterBadge": true,
+        "showGroupIcon": false,
+        "showBadges": false,
+        "badgeFields": [],
+        "availableFilters": [
+          {
+            "id": "expansion_filter",
+            "displayName": "Expansion",
+            "fieldName": "expansion",
+            "type": "dropdown",
+            "showAll": true
+          }
+        ]
+      },
+      {
+        "id": "masterminds",
+        "displayName": "Mastermind",
+        "icon": "person",
+        "priority": 2,
+        "showWhenEmpty": false,
+        "showFilterBadge": true,
+        "showGroupIcon": false,
+        "showBadges": false,
+        "badgeFields": [],
+        "availableFilters": [
+          {
+            "id": "expansion_filter",
+            "displayName": "Expansion",
+            "fieldName": "expansion",
+            "type": "dropdown",
+            "showAll": true
+          }
+        ]
+      },
+      {
+        "id": "heroes",
+        "displayName": "Heroes",
+        "icon": "shield",
+        "priority": 3,
+        "showWhenEmpty": true,
+        "showFilterBadge": true,
+        "additionalFields": [
+          "team",
+          "types"
+        ],
+        "showSearch": true,
+        "showBulkActions": true,
+        "showGroupIcon": true,
+        "showBadges": true,
+        "badgeFields": [
+          "types"
+        ],
+        "availableFilters": [
+          {
+            "id": "expansion_filter",
+            "displayName": "Expansion",
+            "fieldName": "expansion",
+            "type": "dropdown",
+            "showAll": true
+          },
+          {
+            "id": "team_filter",
+            "displayName": "Team",
+            "fieldName": "team",
+            "type": "dropdown",
+            "showAll": true
+          }
+        ],
+        "displayConfig": {
+          "iconField": "team",
+          "multiValueIcons": {
+            "layout": "slices"
+          },
+          "iconMappings": {
+            "Justice League": {
+              "iconData": "team-icons/justiceleague192.png",
+              "type": "asset"
+            },
+            "Titans": {
+              "iconData": "team-icons/titans192.png",
+              "type": "asset"
+            },
+            "Birds Of Prey": {
+              "iconData": "team-icons/birdsofprey192.png",
+              "type": "asset"
+            },
+            "Justice League Dark": {
+              "iconData": "team-icons/justiceleaguedark192.png",
+              "type": "asset"
+            }
+          },
+          "tagConfigs": [
+            {
+              "fieldName": "types",
+              "displayName": "Types",
+              "style": "chip",
+              "colorMappings": {
+                "Covert": "#FF8A80",
+                "Tech": "#90A4AE",
+                "Instinct": "#FFB74D",
+                "Strength": "#81C784",
+                "Ranged": "#64B5F6"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "villains",
+        "displayName": "Villains",
+        "icon": "dangerous",
+        "priority": 4,
+        "showWhenEmpty": true,
+        "showFilterBadge": true,
+        "additionalFields": [],
+        "showGroupIcon": false,
+        "showBadges": false,
+        "badgeFields": [],
+        "availableFilters": [
+          {
+            "id": "expansion_filter",
+            "displayName": "Expansion",
+            "fieldName": "expansion",
+            "type": "dropdown",
+            "showAll": true
+          }
+        ]
+      },
+      {
+        "id": "henchmen",
+        "displayName": "Henchmen",
+        "icon": "groups",
+        "priority": 5,
+        "showWhenEmpty": false,
+        "showFilterBadge": true,
+        "additionalFields": [],
+        "showGroupIcon": false,
+        "showBadges": false,
+        "badgeFields": [],
+        "availableFilters": [
+          {
+            "id": "expansion_filter",
+            "displayName": "Expansion",
+            "fieldName": "expansion",
+            "type": "dropdown",
+            "showAll": true
+          }
+        ]
+      }
+    ],
+    "gameSpecificSections": [
+      {
+        "id": "villain_deck",
+        "displayName": "Villain Deck",
+        "type": "calculated",
+        "showAlways": true,
+        "icon": "view_module",
+        "fields": [
+          "bystanders",
+          "masterStrikes",
+          "schemeTwists"
+        ]
+      },
+      {
+        "id": "unofficial_content",
+        "displayName": "Unofficial content",
+        "type": "text",
+        "content": "Unofficial fan-made content. Assemble Randomizer is not affiliated with, endorsed by or sponsored by DC Comics, Warner Bros. Discovery or Upper Deck. DC and all related names are trademarks of their respective owners. Legendary is a registered trademark of The Upper Deck Company.",
+        "subtitle": "Unofficial fan-made content. Assemble Randomizer is not affiliated with, endorsed by or sponsored by DC Comics, Warner Bros. Discovery or Upper Deck. DC and all related names are trademarks of their respective owners. Legendary is a registered trademark of The Upper Deck Company."
+      }
+    ],
+    "layoutOptions": {
+      "showItemExpansions": true,
+      "sectionStyle": "card",
+      "showSectionIcons": true,
+      "compactMode": false
+    }
+  },
+  "gameOptions": {
+    "numberOfPlayers": {
+      "type": "integer",
+      "minValue": 1,
+      "maxValue": 5,
+      "defaultValue": 2,
+      "displayName": "Number of Players",
+      "description": "How many players will be playing the game",
+      "category": "setup",
+      "isVisible": true,
+      "showInSetup": true
+    }
+  }
+}
